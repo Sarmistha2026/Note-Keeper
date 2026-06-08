@@ -1,2 +1,14 @@
 # Note-Keeper
- Keeper Notes App  A React-based note-taking application.  
+
+A React-based note-taking application.
+
+Features:
+- Create notes
+- Delete notes
+- Responsive design
+- Built with React Hooks
+
+Future Improvements:
+- Edit notes
+- Search functionality
+- User authentication
